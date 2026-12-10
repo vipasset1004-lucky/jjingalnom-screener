@@ -5,29 +5,29 @@
     "smart_money_label": "📈 공격 가능",
     "smart_money_advice": "주도주·강세섹터 위주, 진입 조절",
     "new_high_breadth_trend": "▲",
-    "new_high_breadth_scan": 0.4
+    "new_high_breadth_scan": 0.6
   },
   "counts": {
-    "total": 31,
+    "total": 32,
     "by_verification": {
-      "3": 2,
+      "3": 3,
       "2": 12,
       "1": 17
     },
     "by_category": {
       "A": 2,
-      "B": 1,
+      "B": 2,
       "AB": 0
     }
   },
   "stocks": [
     {
-      "ticker": "011200",
-      "name": "HMM",
+      "ticker": "192820",
+      "name": "코스맥스",
       "market": "KOSPI",
       "themes": [
-        "해운",
-        "물류"
+        "화장품",
+        "ODM"
       ],
       "category": "A",
       "verification": 3,
@@ -36,15 +36,107 @@
         "new_high",
         "divergence"
       ],
-      "combined_score": 42.7,
-      "current_price": 24750.0,
+      "combined_score": 38.3,
+      "current_price": 335000.0,
       "trading": {
         "source": "new_high",
-        "entry": 24750.0,
-        "stop": 23018.0,
-        "tp1": 29700.0,
-        "tp2": 37125.0,
-        "trailing": 22540.0
+        "entry": 335000.0,
+        "stop": 311550.0,
+        "tp1": 402000.0,
+        "tp2": 502500.0,
+        "trailing": 312525.0
+      },
+      "position_size_pct": 9.6,
+      "action": "회피",
+      "action_level": "avoid",
+      "action_emoji": "⛔",
+      "action_reasons": [
+        "실패 돌파"
+      ],
+      "block_reasons": [
+        "실패 돌파"
+      ],
+      "signals_summary": [
+        "⚡ smart-money ",
+        "🎯 new-high A 65 눌림 재돌파형",
+        "📈 divergence B 50 Pocket Pivot 매수"
+      ],
+      "a_signal": 3,
+      "b_signal": 2,
+      "genuine_score": 30,
+      "genuine_rank": "씨앗",
+      "genuine_rank_emoji": "🌱",
+      "genuine_breakdown": {
+        "accumulation": 18,
+        "ignition": 0,
+        "trend": 12,
+        "explosion": 0
+      },
+      "genuine_hits": {
+        "accumulation": [
+          "Pocket Pivot",
+          "거래량 선행 매집",
+          "트렌드 구조"
+        ],
+        "ignition": [],
+        "trend": [
+          "Trend Template 8/8",
+          "ATH"
+        ],
+        "explosion": []
+      },
+      "core_score": 32,
+      "core_rank": "부적합",
+      "core_rank_emoji": "",
+      "core_hits": [
+        "Pocket Pivot",
+        "RSI 61 안전",
+        "60>240선 정배열"
+      ],
+      "core_penalties": [],
+      "super_alpha_score": 26,
+      "super_alpha_rank": "부적합",
+      "super_alpha_rank_emoji": "",
+      "super_alpha_hits": [
+        "ATH",
+        "거래량 고갈 (출발 직전)"
+      ],
+      "is_5bagger": false,
+      "metrics": {
+        "rsi": 61.3,
+        "sm_score": 0.0,
+        "nh_score": 65,
+        "dv_score": 50,
+        "sm_labels": [],
+        "nh_type_ko": "눌림 재돌파형",
+        "nh_grade": "A",
+        "dv_grade": "B"
+      }
+    },
+    {
+      "ticker": "011200",
+      "name": "HMM",
+      "market": "KOSPI",
+      "themes": [
+        "해운",
+        "물류"
+      ],
+      "category": "B",
+      "verification": 3,
+      "sources": [
+        "smart_money",
+        "new_high",
+        "divergence"
+      ],
+      "combined_score": 37.3,
+      "current_price": 24850.0,
+      "trading": {
+        "source": "new_high",
+        "entry": 24850.0,
+        "stop": 23110.0,
+        "tp1": 29820.0,
+        "tp2": 37275.0,
+        "trailing": 22728.0
       },
       "position_size_pct": 9.6,
       "action": "조심 분할",
@@ -57,18 +149,18 @@
       "block_reasons": [],
       "signals_summary": [
         "⚡ smart-money ",
-        "🎯 new-high A+ 74 눌림 재돌파형",
+        "🎯 new-high A 58 눌림 재돌파형",
         "📈 divergence B 54 거래량 선행 매집"
       ],
-      "a_signal": 4,
+      "a_signal": 3,
       "b_signal": 4,
-      "genuine_score": 25,
+      "genuine_score": 23,
       "genuine_rank": "씨앗",
       "genuine_rank_emoji": "🌱",
       "genuine_breakdown": {
         "accumulation": 15,
         "ignition": 0,
-        "trend": 8,
+        "trend": 6,
         "explosion": 2
       },
       "genuine_hits": {
@@ -92,25 +184,23 @@
         "52주 신고가"
       ],
       "core_penalties": [],
-      "super_alpha_score": 46,
-      "super_alpha_rank": "WATCH",
-      "super_alpha_rank_emoji": "🔍",
+      "super_alpha_score": 37,
+      "super_alpha_rank": "부적합",
+      "super_alpha_rank_emoji": "",
       "super_alpha_hits": [
-        "A+ 등급",
         "외인 5일 +243만주",
         "기관 5일 +50만주",
-        "동시매매 3일",
-        "페널티 0"
+        "동시매매 3일"
       ],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 66.1,
+        "rsi": 66.6,
         "sm_score": 0.0,
-        "nh_score": 74,
+        "nh_score": 58,
         "dv_score": 54,
         "sm_labels": [],
         "nh_type_ko": "눌림 재돌파형",
-        "nh_grade": "A+",
+        "nh_grade": "A",
         "dv_grade": "B"
       }
     },
@@ -129,15 +219,15 @@
         "new_high",
         "divergence"
       ],
-      "combined_score": 34.0,
-      "current_price": 108600.0,
+      "combined_score": 31.0,
+      "current_price": 107600.0,
       "trading": {
         "source": "new_high",
-        "entry": 108600.0,
-        "stop": 100998.0,
-        "tp1": 130320.0,
-        "tp2": 162900.0,
-        "trailing": 104185.0
+        "entry": 107600.0,
+        "stop": 100068.0,
+        "tp1": 129120.0,
+        "tp2": 161400.0,
+        "trailing": 104585.0
       },
       "position_size_pct": 9.6,
       "action": "조심 분할",
@@ -149,18 +239,18 @@
       "block_reasons": [],
       "signals_summary": [
         "⚡ smart-money ",
-        "🎯 new-high A+ 75 눌림 재돌파형",
+        "🎯 new-high A 66 눌림 재돌파형",
         "📈 divergence C 27 매집비율 2.2배"
       ],
-      "a_signal": 4,
+      "a_signal": 3,
       "b_signal": 2,
-      "genuine_score": 20,
-      "genuine_rank": "씨앗",
-      "genuine_rank_emoji": "🌱",
+      "genuine_score": 18,
+      "genuine_rank": "미관심",
+      "genuine_rank_emoji": "",
       "genuine_breakdown": {
         "accumulation": 10,
         "ignition": 0,
-        "trend": 10,
+        "trend": 8,
         "explosion": 0
       },
       "genuine_hits": {
@@ -178,29 +268,28 @@
       "core_rank": "부적합",
       "core_rank_emoji": "",
       "core_hits": [
-        "RSI 64 안전",
+        "RSI 61 안전",
         "60>240선 정배열"
       ],
       "core_penalties": [],
-      "super_alpha_score": 43,
-      "super_alpha_rank": "WATCH",
-      "super_alpha_rank_emoji": "🔍",
+      "super_alpha_score": 30,
+      "super_alpha_rank": "부적합",
+      "super_alpha_rank_emoji": "",
       "super_alpha_hits": [
         "ATH",
-        "A+ 등급",
         "RVOL 2.0x",
         "MA20 이격 ±5%",
         "거래량 고갈 (출발 직전)"
       ],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 64.3,
+        "rsi": 61.3,
         "sm_score": 0.0,
-        "nh_score": 75,
+        "nh_score": 66,
         "dv_score": 27,
         "sm_labels": [],
         "nh_type_ko": "눌림 재돌파형",
-        "nh_grade": "A+",
+        "nh_grade": "A",
         "dv_grade": "C"
       }
     },
@@ -264,13 +353,12 @@
         "trend": [],
         "explosion": []
       },
-      "core_score": 47,
+      "core_score": 43,
       "core_rank": "관찰",
       "core_rank_emoji": "🔍",
       "core_hits": [
         "OBV 다이버전스",
-        "Pocket Pivot",
-        "RSI 61 안전"
+        "Pocket Pivot"
       ],
       "core_penalties": [],
       "super_alpha_score": 0,
@@ -279,7 +367,7 @@
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 60.8,
+        "rsi": 65.6,
         "sm_score": 0.0,
         "nh_score": null,
         "dv_score": 62,
@@ -352,7 +440,7 @@
       "core_rank_emoji": "",
       "core_hits": [
         "Pocket Pivot",
-        "RSI 59 안전"
+        "RSI 63 안전"
       ],
       "core_penalties": [],
       "super_alpha_score": 0,
@@ -361,7 +449,7 @@
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 58.8,
+        "rsi": 62.9,
         "sm_score": 0.0,
         "nh_score": null,
         "dv_score": 57,
@@ -399,7 +487,6 @@
       "action_level": "cautious",
       "action_emoji": "⚠️",
       "action_reasons": [
-        "RSI 76 다소 높음",
         "추세 검증 부족",
         "출발 신호 미발현",
         "종합 점수 부족"
@@ -430,23 +517,21 @@
         "trend": [],
         "explosion": []
       },
-      "core_score": 28,
-      "core_rank": "부적합",
-      "core_rank_emoji": "",
+      "core_score": 41,
+      "core_rank": "관찰",
+      "core_rank_emoji": "🔍",
       "core_hits": [
         "OBV 다이버전스",
         "Pocket Pivot"
       ],
-      "core_penalties": [
-        "RSI 76 부담"
-      ],
+      "core_penalties": [],
       "super_alpha_score": 0,
       "super_alpha_rank": "N/A",
       "super_alpha_rank_emoji": "",
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 75.5,
+        "rsi": 69.0,
         "sm_score": 0.0,
         "nh_score": null,
         "dv_score": 52,
@@ -479,16 +564,15 @@
         "tp2": 24285.0
       },
       "position_size_pct": 6.4,
-      "action": "조심 분할",
-      "action_level": "cautious",
-      "action_emoji": "⚠️",
+      "action": "회피",
+      "action_level": "avoid",
+      "action_emoji": "⛔",
       "action_reasons": [
-        "RSI 72 다소 높음",
-        "추세 검증 부족",
-        "출발 신호 미발현",
-        "종합 점수 부족"
+        "divergence 과열"
       ],
-      "block_reasons": [],
+      "block_reasons": [
+        "divergence 과열"
+      ],
       "signals_summary": [
         "⚡ smart-money ",
         "📈 divergence B 51 Pocket Pivot 매수"
@@ -517,7 +601,7 @@
           "매집 209일"
         ]
       },
-      "core_score": 33,
+      "core_score": 25,
       "core_rank": "부적합",
       "core_rank_emoji": "",
       "core_hits": [
@@ -525,14 +609,16 @@
         "Pocket Pivot",
         "거래대금 3.2배"
       ],
-      "core_penalties": [],
+      "core_penalties": [
+        "RSI 79 부담"
+      ],
       "super_alpha_score": 0,
       "super_alpha_rank": "N/A",
       "super_alpha_rank_emoji": "",
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 72.4,
+        "rsi": 78.6,
         "sm_score": 0.0,
         "nh_score": null,
         "dv_score": 51,
@@ -605,7 +691,7 @@
       "core_rank_emoji": "",
       "core_hits": [
         "Pocket Pivot",
-        "RSI 64 안전"
+        "RSI 59 안전"
       ],
       "core_penalties": [],
       "super_alpha_score": 0,
@@ -614,7 +700,7 @@
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 64.1,
+        "rsi": 59.2,
         "sm_score": 0.0,
         "nh_score": null,
         "dv_score": 50,
@@ -681,12 +767,11 @@
         "trend": [],
         "explosion": []
       },
-      "core_score": 37,
-      "core_rank": "관찰",
-      "core_rank_emoji": "🔍",
+      "core_score": 33,
+      "core_rank": "부적합",
+      "core_rank_emoji": "",
       "core_hits": [
-        "OBV 다이버전스",
-        "RSI 61 안전"
+        "OBV 다이버전스"
       ],
       "core_penalties": [],
       "super_alpha_score": 0,
@@ -695,7 +780,7 @@
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 60.9,
+        "rsi": 67.4,
         "sm_score": 0.0,
         "nh_score": null,
         "dv_score": 43,
@@ -733,9 +818,11 @@
       "action_level": "avoid",
       "action_emoji": "⛔",
       "action_reasons": [
+        "RSI 85 과열",
         "divergence 과열"
       ],
       "block_reasons": [
+        "RSI 85 과열",
         "divergence 과열"
       ],
       "signals_summary": [
@@ -765,7 +852,7 @@
           "중소형 6074억"
         ]
       },
-      "core_score": 22,
+      "core_score": 15,
       "core_rank": "부적합",
       "core_rank_emoji": "",
       "core_hits": [
@@ -774,7 +861,7 @@
         "60>240선 정배열"
       ],
       "core_penalties": [
-        "RSI 79 부담"
+        "RSI 85 과열"
       ],
       "super_alpha_score": 0,
       "super_alpha_rank": "N/A",
@@ -782,7 +869,7 @@
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 79.0,
+        "rsi": 85.2,
         "sm_score": 0.0,
         "nh_score": null,
         "dv_score": 37,
@@ -851,11 +938,11 @@
         "trend": [],
         "explosion": []
       },
-      "core_score": 29,
+      "core_score": 26,
       "core_rank": "부적합",
       "core_rank_emoji": "",
       "core_hits": [
-        "RSI 52 매우 안전",
+        "RSI 61 안전",
         "60>240선 정배열",
         "VCP 진행"
       ],
@@ -866,7 +953,7 @@
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 51.5,
+        "rsi": 61.2,
         "sm_score": 0.0,
         "nh_score": null,
         "dv_score": 36,
@@ -951,7 +1038,7 @@
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 62.3,
+        "rsi": 61.5,
         "sm_score": 0.0,
         "nh_score": null,
         "dv_score": 31,
@@ -1024,7 +1111,7 @@
       "core_rank_emoji": "🔍",
       "core_hits": [
         "OBV 다이버전스",
-        "RSI 56 안전",
+        "RSI 58 안전",
         "60>240선 정배열"
       ],
       "core_penalties": [],
@@ -1034,7 +1121,7 @@
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 56.5,
+        "rsi": 58.3,
         "sm_score": 0.0,
         "nh_score": null,
         "dv_score": 30,
@@ -1101,13 +1188,12 @@
         "trend": [],
         "explosion": []
       },
-      "core_score": 37,
-      "core_rank": "관찰",
-      "core_rank_emoji": "🔍",
+      "core_score": 33,
+      "core_rank": "부적합",
+      "core_rank_emoji": "",
       "core_hits": [
         "OBV 다이버전스",
-        "Pocket Pivot",
-        "RSI 58 안전"
+        "Pocket Pivot"
       ],
       "core_penalties": [],
       "super_alpha_score": 0,
@@ -1116,7 +1202,7 @@
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 57.6,
+        "rsi": 68.7,
         "sm_score": 0.0,
         "nh_score": null,
         "dv_score": 24,
@@ -1154,7 +1240,7 @@
       "action_level": "cautious",
       "action_emoji": "⚠️",
       "action_reasons": [
-        "RSI 77 다소 높음",
+        "RSI 78 다소 높음",
         "추세 검증 부족",
         "종합 점수 부족"
       ],
@@ -1193,7 +1279,7 @@
         "거래대금 4.8배"
       ],
       "core_penalties": [
-        "RSI 77 부담"
+        "RSI 78 부담"
       ],
       "super_alpha_score": 0,
       "super_alpha_rank": "N/A",
@@ -1201,7 +1287,7 @@
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 77.4,
+        "rsi": 78.2,
         "sm_score": 0.0,
         "nh_score": null,
         "dv_score": 22,
@@ -1237,7 +1323,7 @@
       "action_level": "cautious",
       "action_emoji": "⚠️",
       "action_reasons": [
-        "RSI 74 다소 높음",
+        "RSI 75 다소 높음",
         "단일 소스 신호",
         "추세 검증 부족",
         "출발 신호 미발현",
@@ -1285,7 +1371,7 @@
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 73.9,
+        "rsi": 74.7,
         "sm_score": null,
         "nh_score": null,
         "dv_score": 67,
@@ -1322,7 +1408,6 @@
       "action_level": "cautious",
       "action_emoji": "⚠️",
       "action_reasons": [
-        "RSI 71 다소 높음",
         "단일 소스 신호",
         "추세 검증 부족",
         "출발 신호 미발현",
@@ -1355,7 +1440,7 @@
           "미발견 강신호"
         ]
       },
-      "core_score": 21,
+      "core_score": 26,
       "core_rank": "부적합",
       "core_rank_emoji": "",
       "core_hits": [
@@ -1368,7 +1453,7 @@
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 71.1,
+        "rsi": 67.0,
         "sm_score": null,
         "nh_score": null,
         "dv_score": 62,
@@ -1400,17 +1485,15 @@
         "tp2": 19725.0
       },
       "position_size_pct": 4.0,
-      "action": "조심 분할",
-      "action_level": "cautious",
-      "action_emoji": "⚠️",
+      "action": "회피",
+      "action_level": "avoid",
+      "action_emoji": "⛔",
       "action_reasons": [
-        "RSI 79 다소 높음",
-        "단일 소스 신호",
-        "추세 검증 부족",
-        "출발 신호 미발현",
-        "종합 점수 부족"
+        "RSI 84 과열"
       ],
-      "block_reasons": [],
+      "block_reasons": [
+        "RSI 84 과열"
+      ],
       "signals_summary": [
         "📈 divergence A 59 Pocket Pivot 매수"
       ],
@@ -1438,7 +1521,7 @@
           "미발견 강신호"
         ]
       },
-      "core_score": 30,
+      "core_score": 23,
       "core_rank": "부적합",
       "core_rank_emoji": "",
       "core_hits": [
@@ -1447,7 +1530,7 @@
         "Pocket Pivot"
       ],
       "core_penalties": [
-        "RSI 79 부담"
+        "RSI 84 과열"
       ],
       "super_alpha_score": 0,
       "super_alpha_rank": "N/A",
@@ -1455,7 +1538,7 @@
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 78.7,
+        "rsi": 84.3,
         "sm_score": null,
         "nh_score": null,
         "dv_score": 59,
@@ -1463,92 +1546,6 @@
         "nh_type_ko": null,
         "nh_grade": null,
         "dv_grade": "A"
-      }
-    },
-    {
-      "ticker": "053030",
-      "name": "바이넥스",
-      "market": "",
-      "themes": [
-        "바이오",
-        "CMO"
-      ],
-      "category": "watch",
-      "verification": 1,
-      "sources": [
-        "divergence"
-      ],
-      "combined_score": 53.0,
-      "current_price": 7910.0,
-      "trading": {
-        "source": "fallback_backtest",
-        "entry": 7910.0,
-        "stop": 7356.3,
-        "tp1": 9492.0,
-        "tp2": 11865.0
-      },
-      "position_size_pct": 4.0,
-      "action": "조심 분할",
-      "action_level": "cautious",
-      "action_emoji": "⚠️",
-      "action_reasons": [
-        "RSI 76 다소 높음",
-        "단일 소스 신호",
-        "추세 검증 부족",
-        "출발 신호 미발현",
-        "종합 점수 부족"
-      ],
-      "block_reasons": [],
-      "signals_summary": [
-        "📈 divergence B 53 Pocket Pivot 매수"
-      ],
-      "a_signal": 0,
-      "b_signal": 3,
-      "genuine_score": 21,
-      "genuine_rank": "씨앗",
-      "genuine_rank_emoji": "🌱",
-      "genuine_breakdown": {
-        "accumulation": 19,
-        "ignition": 0,
-        "trend": 0,
-        "explosion": 2
-      },
-      "genuine_hits": {
-        "accumulation": [
-          "Pocket Pivot",
-          "거래량 선행 매집",
-          "20주선 안착"
-        ],
-        "ignition": [],
-        "trend": [],
-        "explosion": [
-          "미발견 강신호"
-        ]
-      },
-      "core_score": 21,
-      "core_rank": "부적합",
-      "core_rank_emoji": "",
-      "core_hits": [
-        "거래량 선행 매집",
-        "Pocket Pivot"
-      ],
-      "core_penalties": [
-        "RSI 76 부담"
-      ],
-      "super_alpha_score": 0,
-      "super_alpha_rank": "N/A",
-      "super_alpha_rank_emoji": "",
-      "super_alpha_hits": [],
-      "is_5bagger": false,
-      "metrics": {
-        "rsi": 75.6,
-        "sm_score": null,
-        "nh_score": null,
-        "dv_score": 53,
-        "sm_labels": [],
-        "nh_type_ko": null,
-        "nh_grade": null,
-        "dv_grade": "B"
       }
     },
     {
@@ -1622,7 +1619,91 @@
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 66.7,
+        "rsi": 69.1,
+        "sm_score": null,
+        "nh_score": null,
+        "dv_score": 53,
+        "sm_labels": [],
+        "nh_type_ko": null,
+        "nh_grade": null,
+        "dv_grade": "B"
+      }
+    },
+    {
+      "ticker": "053030",
+      "name": "바이넥스",
+      "market": "",
+      "themes": [
+        "바이오",
+        "CMO"
+      ],
+      "category": "watch",
+      "verification": 1,
+      "sources": [
+        "divergence"
+      ],
+      "combined_score": 53.0,
+      "current_price": 7910.0,
+      "trading": {
+        "source": "fallback_backtest",
+        "entry": 7910.0,
+        "stop": 7356.3,
+        "tp1": 9492.0,
+        "tp2": 11865.0
+      },
+      "position_size_pct": 4.0,
+      "action": "조심 분할",
+      "action_level": "cautious",
+      "action_emoji": "⚠️",
+      "action_reasons": [
+        "RSI 72 다소 높음",
+        "단일 소스 신호",
+        "추세 검증 부족",
+        "출발 신호 미발현",
+        "종합 점수 부족"
+      ],
+      "block_reasons": [],
+      "signals_summary": [
+        "📈 divergence B 53 Pocket Pivot 매수"
+      ],
+      "a_signal": 0,
+      "b_signal": 3,
+      "genuine_score": 21,
+      "genuine_rank": "씨앗",
+      "genuine_rank_emoji": "🌱",
+      "genuine_breakdown": {
+        "accumulation": 19,
+        "ignition": 0,
+        "trend": 0,
+        "explosion": 2
+      },
+      "genuine_hits": {
+        "accumulation": [
+          "Pocket Pivot",
+          "거래량 선행 매집",
+          "20주선 안착"
+        ],
+        "ignition": [],
+        "trend": [],
+        "explosion": [
+          "미발견 강신호"
+        ]
+      },
+      "core_score": 29,
+      "core_rank": "부적합",
+      "core_rank_emoji": "",
+      "core_hits": [
+        "거래량 선행 매집",
+        "Pocket Pivot"
+      ],
+      "core_penalties": [],
+      "super_alpha_score": 0,
+      "super_alpha_rank": "N/A",
+      "super_alpha_rank_emoji": "",
+      "super_alpha_hits": [],
+      "is_5bagger": false,
+      "metrics": {
+        "rsi": 72.4,
         "sm_score": null,
         "nh_score": null,
         "dv_score": 53,
@@ -1658,10 +1739,10 @@
       "action_level": "avoid",
       "action_emoji": "⛔",
       "action_reasons": [
-        "RSI 80 과열"
+        "RSI 88 과열"
       ],
       "block_reasons": [
-        "RSI 80 과열"
+        "RSI 88 과열"
       ],
       "signals_summary": [
         "📈 divergence B 53 Pocket Pivot 매수"
@@ -1698,7 +1779,7 @@
         "Pocket Pivot"
       ],
       "core_penalties": [
-        "RSI 80 과열"
+        "RSI 88 과열"
       ],
       "super_alpha_score": 0,
       "super_alpha_rank": "N/A",
@@ -1706,7 +1787,7 @@
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 80.1,
+        "rsi": 88.4,
         "sm_score": null,
         "nh_score": null,
         "dv_score": 53,
@@ -1774,12 +1855,11 @@
           "미발견 강신호"
         ]
       },
-      "core_score": 30,
+      "core_score": 26,
       "core_rank": "부적합",
       "core_rank_emoji": "",
       "core_hits": [
-        "Pocket Pivot",
-        "RSI 65 안전"
+        "Pocket Pivot"
       ],
       "core_penalties": [],
       "super_alpha_score": 0,
@@ -1788,7 +1868,7 @@
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 64.6,
+        "rsi": 68.8,
         "sm_score": null,
         "nh_score": null,
         "dv_score": 50,
@@ -1825,7 +1905,7 @@
       "action_level": "cautious",
       "action_emoji": "⚠️",
       "action_reasons": [
-        "RSI 77 다소 높음",
+        "RSI 72 다소 높음",
         "단일 소스 신호",
         "추세 검증 부족",
         "출발 신호 미발현",
@@ -1857,22 +1937,20 @@
           "미발견 강신호"
         ]
       },
-      "core_score": 20,
+      "core_score": 28,
       "core_rank": "부적합",
       "core_rank_emoji": "",
       "core_hits": [
         "OBV 다이버전스"
       ],
-      "core_penalties": [
-        "RSI 77 부담"
-      ],
+      "core_penalties": [],
       "super_alpha_score": 0,
       "super_alpha_rank": "N/A",
       "super_alpha_rank_emoji": "",
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 76.8,
+        "rsi": 71.9,
         "sm_score": null,
         "nh_score": null,
         "dv_score": 47,
@@ -1947,7 +2025,7 @@
       "core_hits": [
         "OBV 다이버전스",
         "거래량 선행 매집",
-        "RSI 39 매우 안전"
+        "RSI 53 매우 안전"
       ],
       "core_penalties": [],
       "super_alpha_score": 0,
@@ -1956,7 +2034,7 @@
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 38.6,
+        "rsi": 53.4,
         "sm_score": null,
         "nh_score": null,
         "dv_score": 41,
@@ -1992,7 +2070,7 @@
       "action_level": "cautious",
       "action_emoji": "⚠️",
       "action_reasons": [
-        "RSI 76 다소 높음",
+        "RSI 74 다소 높음",
         "단일 소스 신호",
         "추세 검증 부족",
         "출발 신호 미발현",
@@ -2025,24 +2103,22 @@
           "미발견 강신호"
         ]
       },
-      "core_score": 30,
-      "core_rank": "부적합",
-      "core_rank_emoji": "",
+      "core_score": 38,
+      "core_rank": "관찰",
+      "core_rank_emoji": "🔍",
       "core_hits": [
         "OBV 다이버전스",
         "거래량 선행 매집",
         "Pocket Pivot"
       ],
-      "core_penalties": [
-        "RSI 76 부담"
-      ],
+      "core_penalties": [],
       "super_alpha_score": 0,
       "super_alpha_rank": "N/A",
       "super_alpha_rank_emoji": "",
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 75.8,
+        "rsi": 74.5,
         "sm_score": null,
         "nh_score": null,
         "dv_score": 38,
@@ -2135,6 +2211,89 @@
       }
     },
     {
+      "ticker": "276730",
+      "name": "제주맥주",
+      "market": "",
+      "themes": [
+        "식품",
+        "수제맥주"
+      ],
+      "category": "watch",
+      "verification": 1,
+      "sources": [
+        "divergence"
+      ],
+      "combined_score": 29.0,
+      "current_price": 820.0,
+      "trading": {
+        "source": "fallback_backtest",
+        "entry": 820.0,
+        "stop": 762.6,
+        "tp1": 984.0,
+        "tp2": 1230.0
+      },
+      "position_size_pct": 4.0,
+      "action": "조심 분할",
+      "action_level": "cautious",
+      "action_emoji": "⚠️",
+      "action_reasons": [
+        "단일 소스 신호",
+        "추세 검증 부족",
+        "출발 신호 미발현",
+        "종합 점수 부족"
+      ],
+      "block_reasons": [],
+      "signals_summary": [
+        "📈 divergence C 29 OBV 매집 다이버전스"
+      ],
+      "a_signal": 0,
+      "b_signal": 2,
+      "genuine_score": 24,
+      "genuine_rank": "씨앗",
+      "genuine_rank_emoji": "🌱",
+      "genuine_breakdown": {
+        "accumulation": 22,
+        "ignition": 0,
+        "trend": 0,
+        "explosion": 2
+      },
+      "genuine_hits": {
+        "accumulation": [
+          "OBV 다이버전스",
+          "거래량 선행 매집"
+        ],
+        "ignition": [],
+        "trend": [],
+        "explosion": [
+          "미발견 강신호"
+        ]
+      },
+      "core_score": 48,
+      "core_rank": "관찰",
+      "core_rank_emoji": "🔍",
+      "core_hits": [
+        "OBV 다이버전스",
+        "거래량 선행 매집",
+        "RSI 43 매우 안전"
+      ],
+      "core_penalties": [],
+      "super_alpha_score": 0,
+      "super_alpha_rank": "N/A",
+      "super_alpha_rank_emoji": "",
+      "super_alpha_hits": [],
+      "is_5bagger": false,
+      "metrics": {
+        "rsi": 42.6,
+        "sm_score": null,
+        "nh_score": null,
+        "dv_score": 29,
+        "sm_labels": [],
+        "nh_type_ko": null,
+        "nh_grade": null,
+        "dv_grade": "C"
+      }
+    },
+    {
       "ticker": "230360",
       "name": "에코마케팅",
       "market": "",
@@ -2216,89 +2375,6 @@
       }
     },
     {
-      "ticker": "276730",
-      "name": "제주맥주",
-      "market": "",
-      "themes": [
-        "식품",
-        "수제맥주"
-      ],
-      "category": "watch",
-      "verification": 1,
-      "sources": [
-        "divergence"
-      ],
-      "combined_score": 29.0,
-      "current_price": 820.0,
-      "trading": {
-        "source": "fallback_backtest",
-        "entry": 820.0,
-        "stop": 762.6,
-        "tp1": 984.0,
-        "tp2": 1230.0
-      },
-      "position_size_pct": 4.0,
-      "action": "조심 분할",
-      "action_level": "cautious",
-      "action_emoji": "⚠️",
-      "action_reasons": [
-        "단일 소스 신호",
-        "추세 검증 부족",
-        "출발 신호 미발현",
-        "종합 점수 부족"
-      ],
-      "block_reasons": [],
-      "signals_summary": [
-        "📈 divergence C 29 OBV 매집 다이버전스"
-      ],
-      "a_signal": 0,
-      "b_signal": 2,
-      "genuine_score": 24,
-      "genuine_rank": "씨앗",
-      "genuine_rank_emoji": "🌱",
-      "genuine_breakdown": {
-        "accumulation": 22,
-        "ignition": 0,
-        "trend": 0,
-        "explosion": 2
-      },
-      "genuine_hits": {
-        "accumulation": [
-          "OBV 다이버전스",
-          "거래량 선행 매집"
-        ],
-        "ignition": [],
-        "trend": [],
-        "explosion": [
-          "미발견 강신호"
-        ]
-      },
-      "core_score": 45,
-      "core_rank": "관찰",
-      "core_rank_emoji": "🔍",
-      "core_hits": [
-        "OBV 다이버전스",
-        "거래량 선행 매집",
-        "RSI 58 안전"
-      ],
-      "core_penalties": [],
-      "super_alpha_score": 0,
-      "super_alpha_rank": "N/A",
-      "super_alpha_rank_emoji": "",
-      "super_alpha_hits": [],
-      "is_5bagger": false,
-      "metrics": {
-        "rsi": 58.1,
-        "sm_score": null,
-        "nh_score": null,
-        "dv_score": 29,
-        "sm_labels": [],
-        "nh_type_ko": null,
-        "nh_grade": null,
-        "dv_grade": "C"
-      }
-    },
-    {
       "ticker": "123700",
       "name": "SJM",
       "market": "",
@@ -2363,7 +2439,7 @@
         "OBV 다이버전스",
         "거래량 선행 매집",
         "Pocket Pivot",
-        "RSI 58 안전"
+        "RSI 64 안전"
       ],
       "core_penalties": [],
       "super_alpha_score": 0,
@@ -2372,7 +2448,7 @@
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 58.2,
+        "rsi": 64.4,
         "sm_score": null,
         "nh_score": null,
         "dv_score": 26,
@@ -2439,13 +2515,12 @@
           "미발견 강신호"
         ]
       },
-      "core_score": 40,
+      "core_score": 36,
       "core_rank": "관찰",
       "core_rank_emoji": "🔍",
       "core_hits": [
         "OBV 다이버전스",
-        "거래량 선행 매집",
-        "RSI 55 안전"
+        "거래량 선행 매집"
       ],
       "core_penalties": [],
       "super_alpha_score": 0,
@@ -2454,7 +2529,7 @@
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 55.2,
+        "rsi": 66.5,
         "sm_score": null,
         "nh_score": null,
         "dv_score": 24,
@@ -2526,7 +2601,7 @@
       "core_rank_emoji": "🔍",
       "core_hits": [
         "OBV 다이버전스",
-        "RSI 34 매우 안전"
+        "RSI 45 매우 안전"
       ],
       "core_penalties": [],
       "super_alpha_score": 0,
@@ -2535,7 +2610,7 @@
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 34.4,
+        "rsi": 44.8,
         "sm_score": null,
         "nh_score": null,
         "dv_score": 23,
@@ -2603,12 +2678,12 @@
           "미발견 강신호"
         ]
       },
-      "core_score": 40,
+      "core_score": 37,
       "core_rank": "관찰",
       "core_rank_emoji": "🔍",
       "core_hits": [
         "OBV 다이버전스",
-        "RSI 48 매우 안전"
+        "RSI 55 안전"
       ],
       "core_penalties": [],
       "super_alpha_score": 0,
@@ -2617,7 +2692,7 @@
       "super_alpha_hits": [],
       "is_5bagger": false,
       "metrics": {
-        "rsi": 48.2,
+        "rsi": 55.3,
         "sm_score": null,
         "nh_score": null,
         "dv_score": 21,
@@ -2629,7 +2704,7 @@
     }
   ],
   "meta": {
-    "generated_at": "2026-12-09T22:23:06.702044+00:00",
+    "generated_at": "2026-12-10T02:54:16.417085+00:00",
     "sources": {
       "smart_money": {
         "ok": true,
@@ -2638,12 +2713,12 @@
       },
       "new_high": {
         "ok": true,
-        "scan_at": "2026-12-10T07:12:52.871554",
+        "scan_at": "2026-12-10T11:13:05.360325",
         "error": null
       },
       "divergence": {
         "ok": true,
-        "scan_at": "2026-12-09T08:08:30.446833",
+        "scan_at": "2026-12-10T11:26:41.236247",
         "error": null
       }
     },
